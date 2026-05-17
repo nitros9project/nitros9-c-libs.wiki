@@ -55,14 +55,14 @@ The library surface is split across the base C runtime, the OS-9 wrapper layer, 
 
 If the reference grows into per-header pages, the first useful split is:
 
-- `stdio.h Reference`
-- `stdlib.h Reference`
-- `string.h Reference`
-- `unistd.h Reference`
+- [[stdio.h Reference]]
+- [[stdlib.h Reference]]
+- [[string.h Reference]]
+- [[unistd.h Reference]]
 - `signal.h Reference`
 - `time.h Reference`
 - `math.h Reference`
-- `cgfx.h Reference`
+- [[cgfx.h Reference]]
 
 That grouping reflects the parts most likely to be used directly by downstream programs.
 

@@ -13,3 +13,11 @@ The CMOC OS-9 C Library provides the C runtime, float-enabled C library variant,
 
 - [[CMOC OS-9 C Library]]
 - [[Library Reference]]
+
+## Core reference pages
+
+- [[stdio.h Reference]]
+- [[stdlib.h Reference]]
+- [[string.h Reference]]
+- [[unistd.h Reference]]
+- [[cgfx.h Reference]]
