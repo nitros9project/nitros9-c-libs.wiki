@@ -21,13 +21,13 @@ Important constants:
 
 ## Character and word I/O
 
-- [`getc`](https://github.com/nitros9project/cmoc_os9/blob/codex/fix-write-and-float-build/include/stdio.h#L41)(`FILE *stream`)
-- [`ungetc`](https://github.com/nitros9project/cmoc_os9/blob/codex/fix-write-and-float-build/include/stdio.h#L42)(`int c, FILE *stream`)
-- [`getw`](https://github.com/nitros9project/cmoc_os9/blob/codex/fix-write-and-float-build/include/stdio.h#L43)(`FILE *stream`)
-- [`putc`](https://github.com/nitros9project/cmoc_os9/blob/codex/fix-write-and-float-build/include/stdio.h#L44)(`int c, FILE *stream`)
-- [`putw`](https://github.com/nitros9project/cmoc_os9/blob/codex/fix-write-and-float-build/include/stdio.h#L45)(`int w, FILE *stream`)
-- [`puts`](https://github.com/nitros9project/cmoc_os9/blob/codex/fix-write-and-float-build/include/stdio.h#L46)(`const char *s`)
-- [`fputs`](https://github.com/nitros9project/cmoc_os9/blob/codex/fix-write-and-float-build/include/stdio.h#L47)(`const char *s, FILE *stream`)
+- `getc`(`FILE *stream`)
+- `ungetc`(`int c, FILE *stream`)
+- `getw`(`FILE *stream`)
+- `putc`(`int c, FILE *stream`)
+- `putw`(`int w, FILE *stream`)
+- `puts`(`const char *s`)
+- `fputs`(`const char *s, FILE *stream`)
 
 Related macros:
 
@@ -41,10 +41,10 @@ Related macros:
 
 ## Formatted output
 
-- [`printf`](https://github.com/nitros9project/cmoc_os9/blob/codex/fix-write-and-float-build/include/stdio.h#L57)(`const char *fmt, ...`)
-- [`fprintf`](https://github.com/nitros9project/cmoc_os9/blob/codex/fix-write-and-float-build/include/stdio.h#L58)(`FILE *fp, const char *fmt, ...`)
-- [`sprintf`](https://github.com/nitros9project/cmoc_os9/blob/codex/fix-write-and-float-build/include/stdio.h#L59)(`char *str, const char *fmt, ...`)
-- [`_errmsg`](https://github.com/nitros9project/cmoc_os9/blob/codex/fix-write-and-float-build/include/stdio.h#L60)(`int nerr, const char *msg, ...`)
+- `printf`(`const char *fmt, ...`)
+- `fprintf`(`FILE *fp, const char *fmt, ...`)
+- `sprintf`(`char *str, const char *fmt, ...`)
+- `_errmsg`(`int nerr, const char *msg, ...`)
 
 ### Notes
 
@@ -53,27 +53,27 @@ Related macros:
 
 ## Line and block I/O
 
-- [`gets`](https://github.com/nitros9project/cmoc_os9/blob/codex/fix-write-and-float-build/include/stdio.h#L62)(`char *str`)
-- [`fgets`](https://github.com/nitros9project/cmoc_os9/blob/codex/fix-write-and-float-build/include/stdio.h#L63)(`char *str, int size, FILE *stream`)
-- [`fread`](https://github.com/nitros9project/cmoc_os9/blob/codex/fix-write-and-float-build/include/stdio.h#L64)(`void *ptr, size_t size, size_t nmemb, FILE *stream`)
-- [`fwrite`](https://github.com/nitros9project/cmoc_os9/blob/codex/fix-write-and-float-build/include/stdio.h#L65)(`const void *ptr, size_t size, size_t nmemb, FILE *stream`)
+- `gets`(`char *str`)
+- `fgets`(`char *str, int size, FILE *stream`)
+- `fread`(`void *ptr, size_t size, size_t nmemb, FILE *stream`)
+- `fwrite`(`const void *ptr, size_t size, size_t nmemb, FILE *stream`)
 
 ## Stream opening and closing
 
-- [`fopen`](https://github.com/nitros9project/cmoc_os9/blob/codex/fix-write-and-float-build/include/stdio.h#L67)(`const char *path, const char *mode`)
-- [`fdopen`](https://github.com/nitros9project/cmoc_os9/blob/codex/fix-write-and-float-build/include/stdio.h#L68)(`int filedes, const char *mode`)
-- [`freopen`](https://github.com/nitros9project/cmoc_os9/blob/codex/fix-write-and-float-build/include/stdio.h#L69)(`const char *pathname, const char *mode, FILE *stream`)
-- [`popen`](https://github.com/nitros9project/cmoc_os9/blob/codex/fix-write-and-float-build/include/stdio.h#L70)(`const char *command, const char *type`)
-- [`pclose`](https://github.com/nitros9project/cmoc_os9/blob/codex/fix-write-and-float-build/include/stdio.h#L71)(`FILE *stream`)
-- [`fclose`](https://github.com/nitros9project/cmoc_os9/blob/codex/fix-write-and-float-build/include/stdio.h#L72)(`FILE *fp`)
-- [`fflush`](https://github.com/nitros9project/cmoc_os9/blob/codex/fix-write-and-float-build/include/stdio.h#L73)(`FILE *fp`)
-- [`setbuf`](https://github.com/nitros9project/cmoc_os9/blob/codex/fix-write-and-float-build/include/stdio.h#L74)(`FILE *stream, char *buf`)
+- `fopen`(`const char *path, const char *mode`)
+- `fdopen`(`int filedes, const char *mode`)
+- `freopen`(`const char *pathname, const char *mode, FILE *stream`)
+- `popen`(`const char *command, const char *type`)
+- `pclose`(`FILE *stream`)
+- `fclose`(`FILE *fp`)
+- `fflush`(`FILE *fp`)
+- `setbuf`(`FILE *stream, char *buf`)
 
 ## Positioning
 
-- [`fseek`](https://github.com/nitros9project/cmoc_os9/blob/codex/fix-write-and-float-build/include/stdio.h#L76)(`FILE *fp, long pos, int whence`)
-- [`ftell`](https://github.com/nitros9project/cmoc_os9/blob/codex/fix-write-and-float-build/include/stdio.h#L77)(`FILE *fp`)
-- [`rewind`](https://github.com/nitros9project/cmoc_os9/blob/codex/fix-write-and-float-build/include/stdio.h#L78)(`FILE *fp`)
+- `fseek`(`FILE *fp, long pos, int whence`)
+- `ftell`(`FILE *fp`)
+- `rewind`(`FILE *fp`)
 
 Seek origins come from `unistd.h`:
 
