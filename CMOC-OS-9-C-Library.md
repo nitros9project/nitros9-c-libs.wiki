@@ -1,8 +1,8 @@
-# cmoc_os9 Library
+# CMOC OS-9 C Library
 
-`cmoc_os9` provides a C runtime, headers, tests, and graphics support for building OS-9 and NitrOS-9 software with [CMOC](https://perso.b2b2c.ca/~sarrazip/dev/cmoc.html).
+The CMOC OS-9 C Library provides a C runtime, headers, tests, and graphics support for building OS-9 and NitrOS-9 software with [CMOC](https://perso.b2b2c.ca/~sarrazip/dev/cmoc.html).
 
-The project is maintained as a source tree under the `cmoc_os9` repository and is consumed by NitrOS-9 recipe builds for CoCo 3 test disks.
+The project is maintained in the `cmoc_os9` repository and is consumed by NitrOS-9 recipe builds for CoCo 3 test disks.
 
 ## What it provides
 

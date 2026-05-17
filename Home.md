@@ -1,13 +1,13 @@
-Welcome to the `cmoc_os9` wiki.
+Welcome to the CMOC OS-9 C Library wiki.
 
 ## Primary pages
 
-- [[cmoc_os9 Library]]
+- [[CMOC OS-9 C Library]]
 
 ## What this project is
 
-`cmoc_os9` provides the C runtime, float-enabled C library variant, CGFX library, headers, tests, and CoCo 3 disk-harness support used to build OS-9 and NitrOS-9 software with CMOC.
+The CMOC OS-9 C Library provides the C runtime, float-enabled C library variant, CGFX library, headers, tests, and CoCo 3 disk-harness support used to build OS-9 and NitrOS-9 software with CMOC.
 
 ## Suggested next reading
 
-- [[cmoc_os9 Library]]
+- [[CMOC OS-9 C Library]]
