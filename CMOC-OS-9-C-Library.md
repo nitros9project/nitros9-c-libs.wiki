@@ -154,3 +154,7 @@ Work still worth tracking separately:
 - warning cleanup
 - runtime smoke coverage for more CGFX behaviors
 - recipe/integration refinement between `cmoc_os9` and the NitrOS-9 build tree
+
+## Reference
+
+- [[Library Reference]]
