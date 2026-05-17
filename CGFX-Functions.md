@@ -2,6 +2,8 @@
 
 This section is the top-level reference entry for the CGFX library.
 
+Current declarations: [`cgfx/include/cgfx.h`](https://github.com/nitros9project/cmoc_os9/blob/master/cgfx/include/cgfx.h), [`cgfx/include/menu.h`](https://github.com/nitros9project/cmoc_os9/blob/master/cgfx/include/menu.h), [`cgfx/include/dialog.h`](https://github.com/nitros9project/cmoc_os9/blob/master/cgfx/include/dialog.h), and related headers under [`cgfx/include/`](https://github.com/nitros9project/cmoc_os9/tree/master/cgfx/include)
+
 CGFX is the CoCo 3 windowing and graphics support layer used by this project.
 
 The CGFX surface is broad. The most useful way to read it is by subsystem.

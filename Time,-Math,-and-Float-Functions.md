@@ -2,6 +2,8 @@
 
 This section covers time conversion, float-runtime helpers, and math support.
 
+Current declarations: [`include/time.h`](https://github.com/nitros9project/cmoc_os9/blob/master/include/time.h), [`include/math.h`](https://github.com/nitros9project/cmoc_os9/blob/master/include/math.h), and [`include/stdlib.h`](https://github.com/nitros9project/cmoc_os9/blob/master/include/stdlib.h)
+
 ## Time and date functions
 
 From `time.h`:

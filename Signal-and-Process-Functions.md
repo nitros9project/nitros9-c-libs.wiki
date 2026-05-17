@@ -2,6 +2,8 @@
 
 This section covers process exit, process IDs, signal handling, and related low-level helpers.
 
+Current declarations: [`include/unistd.h`](https://github.com/nitros9project/cmoc_os9/blob/master/include/unistd.h) and [`include/signal.h`](https://github.com/nitros9project/cmoc_os9/blob/master/include/signal.h)
+
 ## Process lifecycle
 
 From `unistd.h`:

@@ -2,6 +2,8 @@
 
 This section covers the buffered stream I/O surface exposed through `stdio.h`.
 
+Current declarations: [`include/stdio.h`](https://github.com/nitros9project/cmoc_os9/blob/master/include/stdio.h)
+
 ## Stream model
 
 The library uses a classic `FILE` structure backed by `_iob[_NFILE]`.

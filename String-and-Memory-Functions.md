@@ -2,6 +2,8 @@
 
 This section covers the byte, string, tokenization, and compatibility helpers exposed through `string.h`.
 
+Current declarations: [`include/string.h`](https://github.com/nitros9project/cmoc_os9/blob/master/include/string.h)
+
 ## Concatenation and copy
 
 - `strcat`: append a null-terminated string.

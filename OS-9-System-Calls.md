@@ -2,6 +2,8 @@
 
 This section covers the low-level and Unix-style file and path interfaces exposed primarily through `unistd.h`, along with the project’s explicit OS-9 wrapper model.
 
+Current declarations: [`include/unistd.h`](https://github.com/nitros9project/cmoc_os9/blob/master/include/unistd.h)
+
 ## Standard file descriptors
 
 - `STDIN_FILENO`
