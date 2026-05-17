@@ -1,49 +1,23 @@
-# stdio.h Reference
+# Stdio Functions
 
-`stdio.h` defines the buffered I/O surface for the CMOC OS-9 C Library.
+This section covers the buffered stream I/O surface exposed through `stdio.h`.
 
-## Types
+## Stream model
 
-### `FILE`
+The library uses a classic `FILE` structure backed by `_iob[_NFILE]`.
 
-The library uses a classic `_iobuf` structure:
-
-- `_ptr`: current buffer pointer
-- `_base`: buffer base
-- `_end`: buffer end
-- `_flag`: status and mode bits
-- `_fd`: OS-9 path number
-- `_save`: single-character save area for unbuffered `ungetc`
-- `_bufsiz`: buffer size
-
-### Standard streams
+Standard streams:
 
 - `stdin`
 - `stdout`
 - `stderr`
 
-These are backed by `_iob[_NFILE]`.
-
-## Constants and flags
+Important constants:
 
 - `BUFSIZ`
-- `_NFILE`
 - `EOF`
 - `EOL`
 - `PMODE`
-
-Internal `FILE` flags include:
-
-- `_READ`
-- `_WRITE`
-- `_UNBUF`
-- `_BIGBUF`
-- `_EOF`
-- `_ERR`
-- `_SCF`
-- `_RBF`
-- `_WRITTEN`
-- `_INIT`
 
 ## Character and word I/O
 
@@ -65,14 +39,17 @@ Related macros:
 - `clearerr`
 - `fileno`
 
-## Formatted I/O
+## Formatted output
 
 - `printf(const char *fmt, ...)`
 - `fprintf(FILE *fp, const char *fmt, ...)`
 - `sprintf(char *str, const char *fmt, ...)`
 - `_errmsg(int nerr, const char *msg, ...)`
 
-Long integer formatting is supported in the current library. Floating-point formatting is available through the float-enabled library variant.
+### Notes
+
+- Long integer formatting is supported in the current library.
+- Floating-point formatting is available through the float-enabled library variant.
 
 ## Line and block I/O
 
@@ -98,7 +75,7 @@ Long integer formatting is supported in the current library. Floating-point form
 - `ftell(FILE *fp)`
 - `rewind(FILE *fp)`
 
-The usual seek origins are provided by `unistd.h`:
+Seek origins come from `unistd.h`:
 
 - `SEEK_SET`
 - `SEEK_CUR`
