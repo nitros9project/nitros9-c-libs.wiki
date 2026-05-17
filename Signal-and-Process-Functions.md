@@ -6,17 +6,17 @@ This section covers process exit, process IDs, signal handling, and related low-
 
 From `unistd.h`:
 
-- `exit(int status)`
-- `_exit(int status)`
-- `getpid(void)`
+- [`exit`](https://github.com/nitros9project/cmoc_os9/blob/codex/fix-write-and-float-build/include/unistd.h#L27)(`int status`)
+- [`_exit`](https://github.com/nitros9project/cmoc_os9/blob/codex/fix-write-and-float-build/include/unistd.h#L28)(`int status`)
+- [`getpid`](https://github.com/nitros9project/cmoc_os9/blob/codex/fix-write-and-float-build/include/unistd.h#L29)(`void`)
 
 ## Signals
 
 From `signal.h`:
 
-- `signal(int interrupt, sighandler_t address)`
-- `intercept(sighandler_t func)`
-- `kill(int tid, int interrupt)`
+- [`signal`](https://github.com/nitros9project/cmoc_os9/blob/codex/fix-write-and-float-build/include/signal.h#L14)(`int interrupt, sighandler_t address`)
+- [`intercept`](https://github.com/nitros9project/cmoc_os9/blob/codex/fix-write-and-float-build/include/signal.h#L15)(`sighandler_t func`)
+- [`kill`](https://github.com/nitros9project/cmoc_os9/blob/codex/fix-write-and-float-build/include/signal.h#L16)(`int tid, int interrupt`)
 
 Signal constants:
 
