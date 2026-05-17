@@ -10,7 +10,7 @@ The project currently builds three main libraries:
 
 - `lib/libc.a`: base C library for integer and string-oriented programs
 - `lib/libcf.a`: floating-point-enabled C library using the MC6839 float path
-- `cgfx/libcgfx.a`: CGFX support library for graphics, windows, menus, dialogs, and related UI helpers
+- `cgfx/libcgfx.a`: CGFX support library for CoCo 3 windowing, graphics, menus, dialogs, and related UI helpers
 
 It also provides:
 
@@ -127,7 +127,7 @@ The recipe is designed as a developer integration harness rather than a generic 
 
 ## CGFX status
 
-The CGFX side includes:
+The CGFX side is specifically aimed at the CoCo 3 windowing environment and includes:
 
 - low-level drawing helpers
 - text and sound support

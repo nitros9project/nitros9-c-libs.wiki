@@ -2,6 +2,8 @@
 
 This section is the top-level reference entry for the CGFX library.
 
+CGFX is the CoCo 3 windowing and graphics support layer used by this project.
+
 The CGFX surface is broad. The most useful way to read it is by subsystem.
 
 ## Utility and setup
